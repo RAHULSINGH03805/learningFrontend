@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn"   type="click">  click me</button>
+    <h1 id="headline">  hello</h1>
+</body>
+<script>  
+let v=document.getElementById("btn");
+v.addEventListener("mouseenter",()=>{  
+    let y=document.getElementById("headline").textContent="helloworld";
+});
+v.addEventListener("mousemove",()=>{  
+    let y=document.getElementById("headline").textContent="hellotest";
+})
+</script>
+</html>
